@@ -1,0 +1,17 @@
+{
+  "title": "Docker Compose — Gère plusieurs services",
+  "description": "Apprends à orchestrer plusieurs containers avec Docker Compose",
+  "difficulty": "beginner",
+  "time": "25 minutes",
+  "details": {
+    "intro": { "text": "intro.md" },
+    "steps": [
+      { "text": "step1.md", "verify": "verify1.sh" },
+      { "text": "step2.md", "verify": "verify2.sh" },
+      { "text": "step3.md", "verify": "verify3.sh" },
+      { "text": "step4.md", "verify": "verify4.sh" }
+    ],
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "ubuntu" }
+}
